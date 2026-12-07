@@ -324,6 +324,9 @@
 .forecast-stages section { border-top: 1px solid var(--line); padding-top: 24px; }
 .forecast-stages h3 { font-size: 23px; margin-bottom: 14px; }
 .forecast-stages p { max-width: 65ch; }
+.empreinte-case .forecast-application h2,
+.empreinte-case .forecast-method h2 { letter-spacing: -0.025em; }
+.empreinte-case .primary:hover { box-shadow: none; }
 @media (max-width: 600px) {
   .forecast-stages { grid-template-columns: 1fr; }
 }

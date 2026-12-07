@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#090b1b" />
+    <meta name="description" content="Empreinte is a Green AI prototype for comparing language models under quality constraints and exploring estimated environmental impacts." />
+    <title>Empreinte · Green AI — Wannes Fraj</title>
+    <link rel="icon" href="assets/favicon.svg?v=wf2" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600&amp;family=Syne:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="automation.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body class="world-automation with-wallpaper project-page empreinte-case">
+    <div class="page-wallpaper" aria-hidden="true">
+      <img src="assets/edge-human-robot.webp" alt="" width="1536" height="1024" fetchpriority="high" />
+    </div>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <nav class="container nav" aria-label="Main navigation">
+        <a class="wordmark" href="index.html" aria-label="Wannes Fraj — home"><img class="monogram" src="assets/favicon.svg" alt="" width="34" height="34" aria-hidden="true" /><span>Wannes Fraj</span></a>
+        <div class="site-sections" role="group" aria-label="Portfolio sections">
+          <a href="index.html#projects">Projects</a>
+          <a href="index.html#certifications">Certificates</a>
+          <a href="index.html#beyond">Experience</a>
+          <a href="index.html#about">About me</a>
+        </div>
+        <a class="nav-contact" href="index.html#contact">Let’s talk <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+    <main id="main" class="container eventplanner-main forecast-case">
+      <a class="back-link" href="index.html#projects">← All projects</a>
+      <header class="eventplanner-header">
+        <h1>Empreinte</h1>
+        <p>Built for MindShift 3.0, this Green AI prototype helps developers compare language models under quality constraints and understand their estimated environmental impact.</p>
+        <div class="tags"><span>React</span><span>FastAPI</span><span>PostgreSQL</span><span>Machine learning</span><span>RAG</span></div>
+        <div class="actions">
+          <a class="button primary" href="https://github.com/wannesfraj/Green-AI" target="_blank" rel="noopener noreferrer">View project on GitHub <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="https://github.com/wannesfraj/Green-AI/blob/main/demo.mp4" target="_blank" rel="noopener noreferrer">Watch the demonstration <span aria-hidden="true">↗</span></a>
+        </div>
+      </header>
+      <section class="forecast-application" aria-labelledby="application-title">
+        <h2 id="application-title">A decision, with its context.</h2>
+        <p>Choose a benchmark, a minimum score and the models you can use. The application compares compatible catalogue profiles using the same output-token scenario and a selected energy, carbon or water objective. A benchmark threshold does not guarantee quality on your own tasks.</p>
+        <figure>
+          <a href="assets/automation/empreinte-comparison.webp" target="_blank" rel="noopener noreferrer" aria-label="View the Empreinte comparison screenshot at full size">
+            <img src="assets/automation/empreinte-comparison.webp" alt="Empreinte interface comparing language models by benchmark threshold and estimated energy" width="1400" height="822" loading="lazy" decoding="async" />
+          </a>
+          <figcaption>Application screenshot from the recorded demonstration · Historical dataset estimates, not measurements of the user's own traffic.</figcaption>
+        </figure>
+      </section>
+      <section class="forecast-method" aria-labelledby="method-title">
+        <h2 id="method-title">From data to an explained choice.</h2>
+        <p>Built for the MindShift 3.0 hackathon, Empreinte brings data analysis, machine learning and a conversational assistant into one decision workflow.</p>
+        <div class="forecast-stages">
+          <section><h3>Compare known models</h3><p>A FastAPI backend filters the historical catalogue by benchmark score and user constraints, then ranks eligible profiles by the chosen estimated impact.</p></section>
+          <section><h3>Explore a new model</h3><p>For a model outside the catalogue, a Random Forest and support vector regression estimate energy from declared metadata and benchmark scores. The result includes an uncertainty interval.</p></section>
+          <section><h3>Explain the result</h3><p>A bounded assistant retrieves project documentation with hybrid keyword and embedding search. It can also read the saved analysis and explain the backend's calculations.</p></section>
+          <section><h3>Show the limits</h3><p>Historical impacts are estimates, not direct measurements. The energy model's validation errors and wide intervals are presented explicitly; adoption requires testing on real tasks.</p></section>
+        </div>
+      </section>
+      <a class="text-link" href="index.html#projects">Back to all projects <span aria-hidden="true">→</span></a>
+    </main>
+    <footer class="container footer">
+      <a class="wordmark" href="index.html"><img class="monogram" src="assets/favicon.svg" alt="" width="34" height="34" aria-hidden="true" /><span>Wannes Fraj</span></a>
+      <p>© <span id="year">2026</span> Wannes Fraj</p>
+      <a href="art/thermal-study.html">Generative visual study <span aria-hidden="true">↗</span></a>
+    </footer>
+  </body>
+</html>
