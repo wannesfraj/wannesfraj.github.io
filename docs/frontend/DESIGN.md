@@ -2,7 +2,7 @@
 
 ## Project groups — user request
 
-The homepage groups the existing project cards into Robotics & Embedded Projects and AI Projects, while retaining the shared Projects navigation and all existing detail pages. AI contains Empreinte (MindShift 3.0), Bicycle Demand Forecasting (MindShift 2.0), CubeSat Thermal Prediction, and EventPlanner. Robotics & Embedded contains the robot projects and Smart Home Shutters. This supersedes the earlier single mixed-grid descriptions below.
+The homepage groups the existing project cards into AI Projects first and Robotics & Embedded Projects second, while retaining the shared Projects navigation and all existing detail pages. AI contains Empreinte (MindShift 3.0), Bicycle Demand Forecasting (MindShift 2.0), CubeSat Thermal Prediction, and EventPlanner. Robotics & Embedded contains the robot projects and Smart Home Shutters. This supersedes the earlier single mixed-grid descriptions below.
 
 The user's visual reference is https://cstam.ieee.tn/. Inspected the rendered site: midnight background, cyan/violet light, dimensional forms, large Syne typography and luminous rounded actions. This direction supersedes the earlier pale-blue design. Original portfolio content and artwork are used; no CSTAM logos, assets or code are copied.
 
